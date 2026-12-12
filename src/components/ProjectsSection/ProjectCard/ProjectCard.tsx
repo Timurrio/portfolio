@@ -1,7 +1,8 @@
 import { AnimatePresence } from "framer-motion"
 import { projectData } from "../../../types/projectData"
 import styles from "./ProjectCard.module.scss"
-import { useState, MouseEvent } from "react"
+import { useState, useEffect, MouseEvent } from "react"
+import { preloadImages, onIdle } from "../../../utils/preloadImages"
 import { motion } from "framer-motion"
 import { LiaExternalLinkAltSolid } from "react-icons/lia";
 import { IoMdCloseCircle } from "react-icons/io";
@@ -46,7 +47,16 @@ export const ProjectCard = ({ data }: ProjectCardProps) => {
     const [isOpen, setIsOpen] = useState(false)
     const [isHover, setIsHover] = useState(false)
 
-    const open = () => setIsOpen(true)
+    // Warm up the first slide in the background so the modal never opens blank
+    useEffect(() => onIdle(() => preloadImages(data.images.slice(0, 1))), [data.images])
+
+    // Fetch the rest as soon as the user shows intent to open this card
+    const preload = () => preloadImages(data.images)
+
+    const open = () => {
+        preload()
+        setIsOpen(true)
+    }
     const close = (e?: MouseEvent) => {
         e?.stopPropagation()
         setIsOpen(false)
@@ -55,7 +65,12 @@ export const ProjectCard = ({ data }: ProjectCardProps) => {
 
     return (
         <motion.div
-            onMouseEnter={() => setIsHover(true)}
+            onMouseEnter={() => {
+                setIsHover(true)
+                preload()
+            }}
+            onFocus={preload}
+            onTouchStart={preload}
             onMouseLeave={() => setIsHover(false)}
             className={styles.container}
             onClick={open}>
