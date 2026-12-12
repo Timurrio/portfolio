@@ -1,45 +1,45 @@
 import React from "react";
 import { projectData } from "../../types/projectData";
 
-import ycdirectoryPreview from "../../assets/ycdirectory/ycDirectoryPreview.png"
-import ycdirectory1 from "../../assets/ycdirectory/ycDirectory1.png"
-import ycdirectory2 from "../../assets/ycdirectory/ycDirectory2.png"
-import ycdirectory3 from "../../assets/ycdirectory/ycDirectory3.png"
-import ycdirectory4 from "../../assets/ycdirectory/ycDirectory4.png"
-import ycdirectory5 from "../../assets/ycdirectory/ycDirectory5.png"
+import ycdirectoryPreview from "../../assets/ycdirectory/ycDirectoryPreview.webp"
+import ycdirectory1 from "../../assets/ycdirectory/ycDirectory1.webp"
+import ycdirectory2 from "../../assets/ycdirectory/ycDirectory2.webp"
+import ycdirectory3 from "../../assets/ycdirectory/ycDirectory3.webp"
+import ycdirectory4 from "../../assets/ycdirectory/ycDirectory4.webp"
+import ycdirectory5 from "../../assets/ycdirectory/ycDirectory5.webp"
 
-import ecommercePreview from "../../assets/ecommerce/ecommercePreview.png"
-import ecommerce1 from "../../assets/ecommerce/ecommerce1.png"
-import ecommerce2 from "../../assets/ecommerce/ecommerce2.png"
-import ecommerce3 from "../../assets/ecommerce/ecommerce3.png"
-import ecommerce4 from "../../assets/ecommerce/ecommerce4.png"
+import ecommercePreview from "../../assets/ecommerce/ecommercePreview.webp"
+import ecommerce1 from "../../assets/ecommerce/ecommerce1.webp"
+import ecommerce2 from "../../assets/ecommerce/ecommerce2.webp"
+import ecommerce3 from "../../assets/ecommerce/ecommerce3.webp"
+import ecommerce4 from "../../assets/ecommerce/ecommerce4.webp"
 
-import pokedexPreview from "../../assets/pokedex/pokedexPreview.jpg"
-import pokedex1 from "../../assets/pokedex/pokedex1.png"
-import pokedex2 from "../../assets/pokedex/pokedex2.png"
-import pokedex3 from "../../assets/pokedex/pokedex3.png"
-import pokedex4 from "../../assets/pokedex/pokedex4.png"
-
-
-import easybankPreview from "../../assets/easybank/easybankPreview.png"
-import easybank2 from "../../assets/easybank/easybank2.png"
-import easybank3 from "../../assets/easybank/easybank3.png"
-import easybank5 from "../../assets/easybank/easybank5.png"
-import easybank6 from "../../assets/easybank/easybank6.png"
+import pokedexPreview from "../../assets/pokedex/pokedexPreview.webp"
+import pokedex1 from "../../assets/pokedex/pokedex1.webp"
+import pokedex2 from "../../assets/pokedex/pokedex2.webp"
+import pokedex3 from "../../assets/pokedex/pokedex3.webp"
+import pokedex4 from "../../assets/pokedex/pokedex4.webp"
 
 
+import easybankPreview from "../../assets/easybank/easybankPreview.webp"
+import easybank2 from "../../assets/easybank/easybank2.webp"
+import easybank3 from "../../assets/easybank/easybank3.webp"
+import easybank5 from "../../assets/easybank/easybank5.webp"
+import easybank6 from "../../assets/easybank/easybank6.webp"
 
-import todoPreview from "../../assets/todo/todoPreview.png"
-import todo1 from "../../assets/todo/todo1.png"
-import todo2 from "../../assets/todo/todo2.png"
-import todo3 from "../../assets/todo/todo3.png"
 
-import moviePreview from "../../assets/movieapp/movieappPreview.png"
-import movie1 from "../../assets/movieapp/movieapp1.png"
-import movie2 from "../../assets/movieapp/movieapp2.png"
-import movie3 from "../../assets/movieapp/movieapp3.png"
-import movie4 from "../../assets/movieapp/movieapp4.png"
-import movie5 from "../../assets/movieapp/movieapp5.png"
+
+import todoPreview from "../../assets/todo/todoPreview.webp"
+import todo1 from "../../assets/todo/todo1.webp"
+import todo2 from "../../assets/todo/todo2.webp"
+import todo3 from "../../assets/todo/todo3.webp"
+
+import moviePreview from "../../assets/movieapp/movieappPreview.webp"
+import movie1 from "../../assets/movieapp/movieapp1.webp"
+import movie2 from "../../assets/movieapp/movieapp2.webp"
+import movie3 from "../../assets/movieapp/movieapp3.webp"
+import movie4 from "../../assets/movieapp/movieapp4.webp"
+import movie5 from "../../assets/movieapp/movieapp5.webp"
 
 
 
